@@ -1,0 +1,20 @@
+# Auto-detect text files; do not force LF/CRLF conversion here.
+# Let users' Git `core.autocrlf` setting control working-copy line endings.
+* text=auto
+
+# Explicit text file types (no eol forced)
+*.py text
+*.html text
+*.css text
+*.js text
+.gitattributes text
+.gitignore text
+
+# Binary files
+/model/*.keras binary
+/model/*.h5 binary
+/model/*.hdf5 binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
